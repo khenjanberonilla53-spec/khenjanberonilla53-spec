@@ -40,23 +40,20 @@
   </a>
   <a
 
-  const numbers = [1, 2];
-const letters = ["a", "b"];
+// Requirement 3: Let variable 1
+let scores = [40, 75, 80, 95];
+// Requirement 3: Let variable 2
+let bonus = [5, 12, 20, 2];
 
-// Requirement 1: Array using .map() (Array 1)
-const doubled = numbers.map((n) => n * 2);
-// Requirement 1: Array using .map() (Array 2)
-const upper = letters.map((l) => l.toUpperCase());
+// Requirement 1: Array using .filter() (Array 1)
+let passing = scores.filter((s) => s >= 75);
+// Requirement 1: Array using .filter() (Array 2)
+let highBonus = bonus.filter((b) => b >= 10);
 
-// Requirement 2: Destructured array 1
-const [num1, num2] = doubled;
-// Requirement 2: Destructured array 2
-const [let1, let2] = upper;
-
-// Requirement 3: Template literal 1
-console.log(`Mapped Numbers: ${num1}, ${num2}`);
-// Requirement 3: Template literal 2
-console.log(`Mapped Letters: ${let1}, ${let2}`);
+// Requirement 2: Loop
+for (let i = 0; i < passing.length; i++) {
+  console.log(passing[i]);
+}
 
 
 
