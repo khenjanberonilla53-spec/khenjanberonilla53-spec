@@ -64,3 +64,11 @@ class Item {
   }
 }
 
+// Requirement 1: Class 2 & Requirement 2: Inheritance
+class Book extends Item {
+  constructor(name, pages) {
+    super(name);
+    this.pages = pages;
+  }
+}
+
