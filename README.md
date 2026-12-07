@@ -39,3 +39,16 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a
+
+  class Vehicle {
+  constructor(brand) {
+    this.brand = brand;
+  }
+  start() {
+    return `${this.brand} engine started.`;
+  }
+  stop() {
+    return `${this.brand} engine stopped.`;
+  }
+}
+
