@@ -40,46 +40,4 @@
   </a>
   <a
 
-  // Requirement 1: Object literal 1
-const obj1 = { a: 1 };
-// Requirement 1: Object literal 2
-const obj2 = { b: 2 };
-// Requirement 1: Object literal 3
-const obj3 = { c: 3 };
-
-// Requirement 2: Spread operator on objects
-const merged = { ...obj1, ...obj2, ...obj3 };
-
-// Requirement 3: Destructured object 1
-const { a } = obj1;
-// Requirement 3: Destructured object 2
-const { b, c } = merged;
-
-console.log(a, b, c);
-
-// Requirement 1: Class 1
-class Item {
-  constructor(name) {
-    this.name = name;
-  }
-}
-
-// Requirement 1: Class 2 & Requirement 2: Inheritance
-class Book extends Item {
-  constructor(name, pages) {
-    super(name);
-    this.pages = pages;
-  }
-}
-
-// Requirement 3: Array
-const library = [
-  new Book("JS Guide", 300),
-  new Book("React Essentials", 250)
-];
-
-// Requirement 4: Loop
-for (let i = 0; i < library.length; i++) {
-  console.log(library[i].name, library[i].pages);
-}
 
