@@ -48,6 +48,11 @@ const doubled = numbers.map((n) => n * 2);
 // Requirement 1: Array using .map() (Array 2)
 const upper = letters.map((l) => l.toUpperCase());
 
+// Requirement 2: Destructured array 1
+const [num1, num2] = doubled;
+// Requirement 2: Destructured array 2
+const [let1, let2] = upper;
+
 
 
 
