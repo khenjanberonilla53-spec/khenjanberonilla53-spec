@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'm Denzel Winston Ortiz
+# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'm Khenjan Beronilla
 
 **BS Information Technology**  
 📍 Calbayog City, Western Samar, Philippines  
-✉️ [ortizdenzel006@gmail.com](mailto:ortizdenzel006@gmail.com)
+✉️ [khenjanberonilla53@gmail.com](mailto:khenjanberonilla53@gmail.com)
 
 <br />
 
@@ -38,7 +38,7 @@
   <a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:ortizdenzel006@gmail.com">
+  <a href="mailto:khenjanberonilla53@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
