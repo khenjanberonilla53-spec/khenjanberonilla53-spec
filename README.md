@@ -44,4 +44,7 @@ const isEven = (n) => n % 2 === 0;
 // Requirement 4: Arrow function 2
 const isPositive = (n) => n > 0;
 
+const arr1 = [-2, 1, 2, 3];
+const arr2 = [4, -5, 6, 7];
+
 
