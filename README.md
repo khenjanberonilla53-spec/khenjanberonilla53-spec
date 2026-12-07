@@ -53,6 +53,10 @@ const [num1, num2] = doubled;
 // Requirement 2: Destructured array 2
 const [let1, let2] = upper;
 
+// Requirement 3: Template literal 1
+console.log(`Mapped Numbers: ${num1}, ${num2}`);
+// Requirement 3: Template literal 2
+console.log(`Mapped Letters: ${let1}, ${let2}`);
 
 
 
