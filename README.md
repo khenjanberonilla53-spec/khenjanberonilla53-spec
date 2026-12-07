@@ -57,3 +57,10 @@ const { b, c } = merged;
 
 console.log(a, b, c);
 
+// Requirement 1: Class 1
+class Item {
+  constructor(name) {
+    this.name = name;
+  }
+}
+
