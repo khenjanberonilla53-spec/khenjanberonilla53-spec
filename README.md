@@ -39,5 +39,9 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a
+// Requirement 4: Arrow function 1
+const isEven = (n) => n % 2 === 0;
+// Requirement 4: Arrow function 2
+const isPositive = (n) => n > 0;
 
 
