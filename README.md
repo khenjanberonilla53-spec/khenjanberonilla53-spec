@@ -78,3 +78,8 @@ const library = [
   new Book("React Essentials", 250)
 ];
 
+// Requirement 4: Loop
+for (let i = 0; i < library.length; i++) {
+  console.log(library[i].name, library[i].pages);
+}
+
