@@ -40,6 +40,15 @@
   </a>
   <a
 
+  const numbers = [1, 2];
+const letters = ["a", "b"];
+
+// Requirement 1: Array using .map() (Array 1)
+const doubled = numbers.map((n) => n * 2);
+// Requirement 1: Array using .map() (Array 2)
+const upper = letters.map((l) => l.toUpperCase());
+
+
 
 
 
