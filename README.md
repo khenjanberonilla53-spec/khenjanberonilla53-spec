@@ -52,5 +52,10 @@ const combined = combineWithDefaults(mapped);
 
 console.log(combined);
 
+// Requirement 3: Arrow function 1
+const matchesCategory = (item, cat) => item.category === cat;
+// Requirement 3: Arrow function 2
+const getNames = (arr) => arr.map((i) => i.name);
+
 
 
