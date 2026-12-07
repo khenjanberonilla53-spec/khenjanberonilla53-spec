@@ -40,7 +40,10 @@
   </a>
   <a
 
-
+// Requirement 2: Arrow function 1
+const doubleVal = (n) => n * 2;
+// Requirement 2: Arrow function 2 & Requirement 3: Spread operator on arrays
+const combineWithDefaults = (arr) => [...arr, 99, 100];
 
 
 
