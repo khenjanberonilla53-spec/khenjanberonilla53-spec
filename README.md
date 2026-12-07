@@ -64,5 +64,9 @@ const item2 = { name: "Pants", category: "Apparel" };
 
 const items = [item1, item2, { name: "Phone", category: "Electronics" }];
 
+// Requirement 1: Array using .filter()
+const apparelOnly = items.filter((item) => matchesCategory(item, "Apparel"));
+console.log(getNames(apparelOnly));
+
 
 
