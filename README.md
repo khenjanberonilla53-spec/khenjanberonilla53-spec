@@ -51,6 +51,13 @@ const format = (n) => `Result: ${n}`;
 // Requirement 1: Arrow function 3
 const print = (msg) => console.log(msg);
 
+const val1 = multiply(list[0]);
+const val2 = multiply(list[1]);
+
+// Requirement 4: Template literal 2
+print(`${format(val1)}`);
+print(format(val2));
+
 
 
 
