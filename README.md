@@ -8,8 +8,8 @@
 
 <br />
 
-<a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/github/followers/ortizdenzel006-ctrl?logo=github&style=for-the-badge&color=0891b2&labelColor=000000" alt="GitHub Followers" />
+<a href="https://www.github.com/khenjanberonilla53-spec" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/github/followers/khenjanberonilla53-spec?logo=github&style=for-the-badge&color=0891b2&labelColor=000000" alt="GitHub Followers" />
 </a>
 
 </div>
@@ -35,10 +35,7 @@
 ### 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer">
+  <a href="https://www.github.com/khenjanberonilla53-spec" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:khenjanberonilla53@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+  <a
